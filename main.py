@@ -4,6 +4,9 @@ def calculate_fizz(n):
         final += "Fizz"
     if n % 5 == 0:
         final += "Buzz"
+    if n % 7 == 0:
+        final += "Bazz"
+
 
 def fizzbuzz(n):
     for i in range(n):
